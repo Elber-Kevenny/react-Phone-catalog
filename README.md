@@ -1,5 +1,6 @@
-LINK PARA DEMONSTRAÇÃO ( https://Elber-Kevenny.github.io/react_phone-catalog/)
-DESIGN DO FIGMA (https://www.figma.com/design/FRxncC4lfyhs6og1L6FGEU/Phone-catalog--V2--Rounded-Style-2?node-id=0-1&p=f)
+[LINK PARA DEMONSTRAÇÃO]( https://Elber-Kevenny.github.io/react_phone-catalog/)
+
+[DESIGN DO FIGMA](https://www.figma.com/design/FRxncC4lfyhs6og1L6FGEU/Phone-catalog--V2--Rounded-Style-2?node-id=0-1&p=f)
 
 Desenvolvimento de uma aplicação web de e-commerce responsável por listagem e detalhamento de smartphones, tablets e acessórios, focada em performance e experiência do usuário (UX).
 
